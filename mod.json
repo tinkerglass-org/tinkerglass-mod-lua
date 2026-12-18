@@ -48,7 +48,7 @@
     }
   },
   "home": {
-    "glyph": "code",
+    "glyph": "settings",
     "idle": "Ready",
     "hint": "Load a Lua script"
   },
