@@ -1,22 +1,10 @@
-# Template (`template`)
+# LUA (`tinkerglass-mod-lua`)
 
-A minimal standalone [tinkerglass](https://github.com/tinkerglass-org/tinkerglass) mod to use as a starting point for your own mods.
+TODO
 
-It demonstrates:
-- reading a setting from `config/<id>.conf` (`watch_opens`),
-- interposing a libc function (`open`) safely inside `dji_glasses`,
-- adding a menu entry with a C callback via `core.menu`,
-- publishing live status to the goggles' Home screen and mod page (`home`, `page`, `tg_status_store`).
+## How to use this mod
 
-## Starting a new mod
-
-1. Create your own GitHub repository from this template (**Use this template** → **Create a new repository**). Naming it `tinkerglass-mod-<name>` is a convention; the mod ID comes from `mod.json`.
-2. Update [`mod.json`](mod.json) and [`template.c`](template.c):
-   - Set `"id"` (2–32 lowercase characters `[a-z0-9_]`; use `<owner>_<name>` for third-party mods to avoid ID collisions) and update `TG_MOD("<id>")` in `template.c` to match.
-   - Update `"name"`, `"version"` (e.g. `"0.1.0"`), `"summary"`, `"description"`, `"authors"`, `"capabilities"`, `"maturity"` (`"alpha"`, `"beta"`, or `"stable"`), and `"links"`.
-   - Set `"platforms"` to the DJI platform IDs and SemVer firmware ranges your mod supports (without leading zeros, e.g. `"zv902": "1.0.1600"` for `01.00.1600`).
-   - Add `"images"` (relative screenshot paths) or `"web": { "panel": "web/Panel.svelte" }` if your mod ships screenshots or a custom web panel.
-   - Replace or update `LICENSE`, `NOTICE`, and `THIRD-PARTY-NOTICES` for your own project and dependencies.
+TODO
 
 ## Developing and testing locally
 
