@@ -39,6 +39,14 @@
       ]
     }
   },
+  "config": {
+    "watch_opens": {
+      "type": "bool",
+      "label": "Log opens of UI pictures",
+      "default": false,
+      "help": "Write a debug log line whenever the stock UI opens an extern_bitmap file."
+    }
+  },
   "home": {
     "glyph": "code",
     "idle": "Ready",
