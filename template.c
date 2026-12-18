@@ -26,7 +26,7 @@
 #include "tg.h"
 #include "tg_status.h"
 
-TG_MOD("template");
+TG_MOD("lua");
 
 static const tg_host *H;
 static int g_watch;               /* setting "watch_opens" */

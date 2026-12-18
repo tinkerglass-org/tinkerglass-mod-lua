@@ -10,3 +10,6 @@ __pycache__/
 *.o
 *.so
 *.zip
+
+.idea/
+.vscode/

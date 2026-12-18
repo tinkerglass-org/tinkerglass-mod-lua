@@ -1,4 +1,4 @@
-This mod (template.c, mod.json) contains no third-party code, fonts or assets.
+## TODO: add notice that we are using LUA here, and that it is licensed under the MIT license.
 
 It is built against the tinkerglass mod SDK headers (tg.h, tg_status.h), which are
 part of tinkerglass (AGPL-3.0-or-later; see NOTICE and LICENSE).

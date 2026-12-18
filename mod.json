@@ -5,15 +5,19 @@
     "zv902": "1.0.1600"
   },
   "sdk": "^1.0.0",
-  "id": "template",
-  "name": "Template",
-  "version": "1.0.2",
-  "summary": "Starting point for new mods: a setting, a libc hook, a menu entry and a row on Home.",
-  "description": "A minimal standalone tinkerglass mod showing how to read settings, interpose a libc call inside dji_glasses, register a More-menu callback, and publish live status to the goggles' Home screen and mod page.",
+  "id": "lua",
+  "name": "LUA",
+  "version": "0.0.1",
+  "summary": "Loads Lua scripts that interact with the tinkerglass framework.",
+  "description": "LUA loads Lua scripts and provides them with access to the tinkerglass framework so they can extend and interact with the goggles.",
   "authors": [
     {
-      "name": "tinkerglass",
-      "github": "https://github.com/tinkerglass-org"
+      "name": "Thalhammer",
+      "github": "https://github.com/Thalhammer"
+    },
+    {
+      "name": "m00nyONE",
+      "github": "https://github.com/m00nyONE"
     }
   ],
   "license": "AGPL-3.0-or-later",
@@ -23,8 +27,7 @@
     "core.menu": "^1.0.0"
   },
   "capabilities": [
-    "interposes open() in dji_glasses to log UI bitmap opens when enabled",
-    "adds a Template entry to the More menu and a live status row on Home"
+    "loads Lua scripts"
   ],
   "build": {
     "preload": {
@@ -36,24 +39,16 @@
       ]
     }
   },
-  "config": {
-    "watch_opens": {
-      "type": "bool",
-      "label": "Log opens of UI pictures",
-      "default": false,
-      "help": "Write a debug log line whenever the stock UI opens an extern_bitmap file."
-    }
-  },
   "home": {
-    "glyph": "settings",
-    "idle": "Not loaded",
-    "hint": "Start it from the web app"
+    "glyph": "code",
+    "idle": "Ready",
+    "hint": "Load a Lua script"
   },
   "page": {
     "status": true
   },
   "links": {
-    "source": "https://github.com/tinkerglass-org/tinkerglass-mod-template",
-    "issues": "https://github.com/tinkerglass-org/tinkerglass-mod-template/issues"
+    "source": "https://github.com/tinkerglass-org/tinkerglass-mod-lua",
+    "issues": "https://github.com/tinkerglass-org/tinkerglass-mod-lua/issues"
   }
 }
